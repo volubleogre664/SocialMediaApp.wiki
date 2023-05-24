@@ -3,6 +3,7 @@
 * React
 * MUI
 * msal-react (Authentication token?)
+* Redux
 
 ## Backend
 
